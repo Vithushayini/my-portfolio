@@ -42,7 +42,7 @@ function Navigation({ onShare }) {
               Share
             </button>
             <a
-              href="/cv.pdf"
+              href="/VithushaUpdated_CV.pdf"
               download
               className="rounded-full bg-rose-600 px-3 py-1.5 text-sm font-semibold text-white transition hover:bg-rose-700"
             >

@@ -9,7 +9,7 @@ function Hero({ profile, onShare, shareMessage }) {
       <div className="grid gap-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
         <div>
           <p className="mb-3 inline-block rounded-full border border-rose-200 bg-rose-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.15em] text-rose-700">
-            Software Developer Portfolio
+            Hi!, I'm
           </p>
           <h1 className="max-w-xl font-['Manrope'] text-4xl font-extrabold leading-tight text-slate-900 md:text-6xl">
             {profile.name}
@@ -40,7 +40,7 @@ function Hero({ profile, onShare, shareMessage }) {
               Share Portfolio
             </button>
             <a
-              href="/cv.pdf"
+              href="/VithushaUpdated_CV.pdf"
               download
               className="rounded-full border border-rose-200 px-5 py-2.5 text-sm font-semibold text-rose-700 transition hover:bg-rose-50"
             >

@@ -2,7 +2,7 @@ function About({ profile }) {
   return (
     <section id="about" className="mx-auto w-full max-w-6xl px-5 py-14 md:px-8">
       <h2 className="font-['Manrope'] text-3xl font-bold text-slate-900 md:text-4xl">About</h2>
-      <p className="mt-5 max-w-3xl text-base leading-relaxed text-slate-600 md:text-lg">{profile.about}</p>
+      <p className="mt-5 max-w-full text-base leading-relaxed text-slate-600 md:text-lg">{profile.about}</p>
 
       <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         <article className="rounded-2xl border border-rose-100 bg-white p-5 shadow-sm">
